@@ -1,0 +1,55 @@
+country,domain,positive,neutral,negative,no_opinion
+Argentina,Athletes,22,25,7,46
+Argentina,Music,16,22,4,58
+Argentina,Food,24,19,4,52
+Australia,Athletes,32,27,2,38
+Australia,Music,21,24,2,52
+Australia,Food,18,24,3,56
+Brazil,Athletes,35,26,2,37
+Brazil,Music,29,25,3,43
+Brazil,Food,36,20,2,41
+Canada,Athletes,42,23,3,31
+Canada,Music,38,27,3,32
+Canada,Food,33,35,4,28
+China,Athletes,21,30,11,38
+China,Music,12,23,11,54
+China,Food,61,25,6,8
+France,Athletes,30,26,3,41
+France,Music,25,24,2,48
+France,Food,49,26,3,22
+Germany,Athletes,31,25,3,40
+Germany,Music,21,27,4,47
+Germany,Food,39,29,7,26
+India,Athletes,11,25,8,56
+India,Music,20,28,12,39
+India,Food,39,21,16,24
+Indonesia,Athletes,10,21,3,66
+Indonesia,Music,8,18,4,70
+Indonesia,Food,22,19,5,53
+Italy,Athletes,29,25,2,43
+Italy,Music,29,27,1,42
+Italy,Food,81,13,1,6
+Japan,Athletes,40,21,1,38
+Japan,Music,26,26,6,43
+Japan,Food,63,20,3,14
+Mexico,Athletes,31,26,4,40
+Mexico,Music,41,30,9,19
+Mexico,Food,77,14,3,6
+Russia,Athletes,18,26,18,38
+Russia,Music,12,20,10,57
+Russia,Food,11,20,11,58
+Saudi Arabia,Athletes,7,22,8,63
+Saudi Arabia,Music,5,18,10,67
+Saudi Arabia,Food,12,16,8,63
+South Africa,Athletes,24,26,4,46
+South Africa,Music,13,20,4,63
+South Africa,Food,12,17,5,66
+South Korea,Athletes,22,23,4,50
+South Korea,Music,22,21,7,50
+South Korea,Food,39,18,6,36
+Turkey,Athletes,11,27,4,57
+Turkey,Music,9,19,5,67
+Turkey,Food,23,18,7,52
+U.K.,Athletes,34,27,3,37
+U.K.,Music,42,26,4,28
+U.K.,Food,23,30,20,27

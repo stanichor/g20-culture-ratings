@@ -1,0 +1,4 @@
+domain,familiarity_loading,favorability_loading,familiarity_residual_variance,favorability_residual_variance,residual_correlation
+Athletes,0.74907488,0.92896783,0.43888682,0.13701877,0.57362127
+Music,0.90542073,0.94257763,0.18021330,0.11154742,0.61159924
+Food,0.76968349,0.50711404,0.40758733,0.74283535,0.83706315
