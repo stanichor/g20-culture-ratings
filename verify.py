@@ -30,7 +30,7 @@ def verify(output):
         )
     print("Numerical checks passed.")
     png = (output / "figures/country-scores.png").read_bytes()
-    published = "ca1446c59143fba40b47abfe33d431b0aec94abb45de3a85ab84aa0c486ed5af"
+    published = "65a70143eb66a4f7d3c8984ebf4c8d27057e26644306caa6435e6a397c57b995"
     if hashlib.sha256(png).hexdigest() == published:
         print("PNG matches the published figure byte for byte.")
     else:

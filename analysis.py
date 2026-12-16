@@ -155,7 +155,7 @@ def reproduce(output):
     estimates.to_csv(results / "parameters.csv", index=False, float_format="%.8f")
     summary = json.dumps(stats, indent=2, allow_nan=False)
     (results / "fit.json").write_text(summary + "\n", encoding="utf-8")
-    save_figure(scores, output / "figures/country-scores.png")
+    save_figure(scores, output / "figures/country-scores.png", stats["factor_correlation"])
     print(summary)
 
 
